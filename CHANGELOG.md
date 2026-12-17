@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/msueberkrueb/cloudflare-dyndns/compare/v1.1.5...v1.1.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.16.0 ([8810d41](https://github.com/msueberkrueb/cloudflare-dyndns/commit/8810d41d18844fc32be35bd14c7815987829ce36))
+
 ## [1.1.5](https://github.com/msueberkrueb/cloudflare-dyndns/compare/v1.1.4...v1.1.5) (2026-11-13)
 
 
