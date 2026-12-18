@@ -1,5 +1,5 @@
 image: ghcr.io/msueberkrueb/cloudflare-dyndns
-tag: 1.1.5
+tag: 1.1.6
 
 schedule: "*/1 * * * *"
 
